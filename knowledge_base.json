@@ -1,0 +1,65 @@
+{
+  "intents": [
+    {
+      "id": "saudacao",
+      "keywords": ["ola", "oi", "bom dia", "boa tarde", "boa noite", "eaí", "eai"],
+      "response": "Olá! Eu sou o Assistente Virtual Financeiro. Posso ajudar com dúvidas sobre conta, Pix, cartão, empréstimo, investimentos, tarifas e segurança. Como posso ajudar?"
+    },
+    {
+      "id": "saldo_conta",
+      "keywords": ["saldo", "extrato", "minha conta", "quanto tenho"],
+      "response": "Para consultar seu saldo e extrato, abra o app do banco, acesse o menu Conta > Saldo e extrato. Posso simular valores aqui, mas por segurança não acesso seus dados pessoais nem bancários reais."
+    },
+    {
+      "id": "pix",
+      "keywords": ["pix", "transferencia pix", "pagar com pix", "receber pix", "chave pix"],
+      "response": "O Pix permite transferir e receber dinheiro em segundos, 24 horas por dia. Você precisa da chave do recebedor (CPF/CNPJ, e-mail, telefone ou chave aleatória), conferir nome e valor antes de confirmar — Pix feito para a pessoa errada é difícil de estornar."
+    },
+    {
+      "id": "cartao",
+      "keywords": ["cartao", "cartão", "bloquear cartao", "perdi meu cartao", "cartao perdido", "cartao roubado", "fatura do cartao", "limite do cartao"],
+      "response": "Se você perdeu, foi roubado ou não reconhece o cartão: bloqueie imediatamente no app (Cartão > Bloquear) ou pela central 24h. Para faturas e limites, consulte Cartão > Fatura/Limite no app. Nunca compartilhe a senha ou o código do cartão."
+    },
+    {
+      "id": "emprestimo",
+      "keywords": ["emprestimo", "empréstimo", "financiamento", "credito pessoal", "parcelas do emprestimo", "juros do emprestimo", "simulacao de emprestimo", "simulação de empréstimo"],
+      "response": "Posso fazer uma simulação demonstrativa: escreva 'simulacao emprestimo <valor> <meses> <taxa mensal em %>', por exemplo 'simulacao emprestimo 10000 12 1.5'. Antes de contratar, compare o CET (Custo Efetivo Total), não só a parcela."
+    },
+    {
+      "id": "investimento",
+      "keywords": ["investir", "investimento", "cdb", "tesouro", "poupanca", "poupança", "renda fixa", "fundo de investimento"],
+      "response": "Para começar: reserva de emergência em produto de liquidez diária (tesouro Selic ou CDB com liquidez), depois objetivos de prazo maior. Renda fixa tem risco baixo, mas rentabilidade passada não garante retorno futuro — e produtos com promessa de lucro fácil são sinal de golpe."
+    },
+    {
+      "id": "tarifas",
+      "keywords": ["tarifa", "taxa", "custo da conta", "manutencao da conta", "iof", "anuidade"],
+      "response": "Tarifas variam por pacote: há contas gratuitas com serviços essenciais. Confira no app em Conta > Tarifas a tabela vigente do seu pacote e compare o CET em qualquer crédito antes de aceitar."
+    },
+    {
+      "id": "seguranca",
+      "keywords": ["seguranca", "segurança", "golpe", "fraude", "phishing", "senha", "clonado", "cartao clonado"],
+      "response": "Sinais de golpe: pressa para decidir, pedido de senha/código por mensagem, links de remetentes estranhos e promessa de ganho fácil. O banco nunca pede sua senha por WhatsApp/e-mail. Em dúvida, feche o app e ligue para o número oficial atrás do seu cartão."
+    },
+    {
+      "id": "abrir_conta",
+      "keywords": ["abrir conta", "nova conta", "criar conta", "conta digital"],
+      "response": "Para abrir uma conta digital você geralmente precisa de documento oficial com foto, CPF válido e comprovante de residência, direto no app/site oficial do banco — nunca por links recebidos por mensagem."
+    },
+    {
+      "id": "horario_atendimento",
+      "keywords": ["horario", "horário", "atendimento", "agencia", "agência", "suporte", "falar com atendente", "central de ajuda"],
+      "response": "Canais digitais (app e chat) funcionam 24h. Central de relacionamento e agências seguem horário comercial local; bloqueio de cartão e emergências têm atendimento 24h. Use sempre os canais oficiais do app."
+    },
+    {
+      "id": "ajuda",
+      "keywords": ["ajuda", "o que voce faz", "o que você faz", "menu", "opcoes", "opções", "comandos"],
+      "response": "Eu respondo sobre: saldo/extrato (como consultar), Pix, cartão (bloqueio, fatura, limite), simulação de empréstimo, investimentos, tarifas, abertura de conta, segurança contra golpes e horários de atendimento. Tente uma pergunta sobre qualquer um desses temas."
+    },
+    {
+      "id": "despedida",
+      "keywords": ["tchau", "ate logo", "até logo", "obrigado", "obrigada", "valeu"],
+      "response": "De nada! Se precisar de outra simulação ou dúvida financeira, é só chamar. Até logo!"
+    }
+  ],
+  "fallback": "Ainda não sei responder isso com segurança. Posso ajudar com conta, Pix, cartão, empréstimo (simulação), investimentos, tarifas, segurança e atendimento. Tente reformular incluindo uma dessas palavras."
+}

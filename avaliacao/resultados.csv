@@ -1,0 +1,21 @@
+pergunta,intencao_esperada,intencao_prevista,correta
+oi bom dia,saudacao,saudacao,true
+como vejo meu saldo e extrato,saldo_conta,saldo_conta,true
+quero fazer um pix para outra pessoa,pix,pix,true
+perdi meu cartao e quero bloquear,cartao,cartao,true
+bloquear cartao roubado,cartao,cartao,true
+simulacao emprestimo 10000 12 1.5,simulacao_emprestimo,simulacao_emprestimo,true
+quero contratar emprestimo pessoal,emprestimo,emprestimo,true
+como investir em cdb,investimento,investimento,true
+vale a pena poupanca ou tesouro,investimento,investimento,true
+quais sao as tarifas da conta,tarifas,tarifas,true
+recebi uma mensagem pedindo minha senha isso e golpe,seguranca,seguranca,true
+como abro uma conta digital,abrir_conta,abrir_conta,true
+qual o horario de atendimento da agencia,horario_atendimento,horario_atendimento,true
+tchau ate logo,despedida,despedida,true
+obrigado pela ajuda,despedida,despedida,true
+me ajuda mostrando as opcoes,ajuda,ajuda,true
+como faco um pix usando chave de email,pix,pix,true
+quero simular um financiamento de imovel,emprestimo,emprestimo,true
+meu cartao foi clonado,seguranca,cartao,false
+qual e a taxa do meu pacote de servicos,tarifas,tarifas,true
